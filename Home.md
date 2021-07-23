@@ -8,3 +8,7 @@ When using `apex-rollup`, there's a lot of information in the [Readme](../blob/m
 - through Flexipages
   - through the `Recalculate Rollup` tab and application
   - through a parent-level record by adding the `Recalc Rollups Button` custom component to a record flexipage
+
+---
+
+By _far_ the most common issue I hear people having when setting `apex-rollup` up is forgetting to enable the `Rollup Settings` Org Wide Default. Don't forget this step!
