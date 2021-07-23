@@ -1,3 +1,5 @@
+# Welcome to the Apex Rollup wiki!
+
 When using `apex-rollup`, there's a lot of information in the [Readme](../blob/main/README.md) to go through. To that end, I'm starting to flesh out in more detail (and with more images) the three primary ways to interact with `Rollup` in an org here:
 
 - through Invocable Actions
