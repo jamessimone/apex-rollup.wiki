@@ -29,21 +29,21 @@ Here's what your Assignment element should look like once all that jazz is done:
 
 Once you've assigned your variable(s) to their respective collections, you're ready to interact with the base invocable action! Click the "+" sign on your flow path and under "Interactions", select "Action" - by default, the actions are brought up with "Categories" as the filtered-on drop-down on the left side of the pop-up. If you scroll down within this categorized list, you'll find "Rollups" as one of the listed categories:
 
-![Find Rollups in the categorized list of Actions](https://github.com/jamesssimone/apex-rollup-images/blob/main/media/search-for-rollups-action-category.PNG)
+![Find Rollups in the categorized list of Actions](https://github.com/jamessimone/apex-rollup-images/blob/main/media/search-for-rollups-action-category.PNG)
 
 Now, when you start typing in the Action search bar on the right side of the pop-up, you'll only see options out of the three invocable actions included with `apex-rollup`:
 
-![Find Rollups in the categorized list of Actions](https://github.com/jamesssimone/apex-rollup-images/blob/main/media/available-rollup-actions.PNG)
+![Find Rollups in the categorized list of Actions](https://github.com/jamessimone/apex-rollup-images/blob/main/media/available-rollup-actions.PNG)
 
 The first search result, `Perform rollup on records` is the "base" invocable action. Once you've selected that, the pop-up will transform and you'll be able to start entering the required information for this Action to work! You'll have to fill out both objects under the "Select Objects" header with the type of child object you're working with* (footnote below) before the other invocable fields will be shown:
 
-![Filling out the base action's first screen](https://github.com/jamesssimone/apex-rollup-images/blob/main/media/filling-out-base-action-screen-1.PNG)
+![Filling out the base action's first screen](https://github.com/jamessimone/apex-rollup-images/blob/main/media/filling-out-base-action-screen-1.PNG)
 
 *: Unless the rollup is triggered from the parent using the `Is Rollup Started From Parent` optional field, in which case you would be selecting the parent type here.
 
 Once you've filled out these fields, the rest of the Action's fields are displayed:
 
-![Filling out the base action's first screen](https://github.com/jamesssimone/apex-rollup-images/blob/main/media/filling-out-base-action-screen-2.PNG)
+![Filling out the base action's first screen](https://github.com/jamessimone/apex-rollup-images/blob/main/media/filling-out-base-action-screen-2.png)
 
 ## Filling Out Action Fields
 
