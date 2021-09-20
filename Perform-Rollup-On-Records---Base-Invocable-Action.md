@@ -51,6 +51,8 @@ Now, let's walk field-by-field through the pictured options on the base Action s
 
 ### Required Fields
 
+**Important note before beginning** - while the below fields are the only ones that are required, there are two record collection fields in the optional section, at least one of which is actually required.
+
 * `Calc Item Calc Field` - the field on your child object that contains the value(s) that will be rolled up. Note that you are using the API name (including the `__c` for custom fields) for the field here, not its field label.
 * `Calc Item Lookup Field` - the field on your child object that contains the reference to the parent object. While "lookup" field is part of the name here, the field does not have to be a lookup; any text field containing a Salesforce Id or other unique identifier on another object will work. Like `Calc Item Calc Field`, use the field's API name.
 * `Rollup Object API Name` - this is the API name for the parent object. Going off of the example pictured above, I would use `RollupParent__c` here.
@@ -73,9 +75,22 @@ Now, let's walk field-by-field through the pictured options on the base Action s
   - REFRESH - if you want the rollup action to fully recalculate the rollup values for any parent object that has children records passed through the flow
   - DELETE - if your flow runs before a record is deleted
 
+Here's what the base action's required fields look like when filled out:
+
+![Filling out the base action's first screen](https://github.com/jamessimone/apex-rollup-images/blob/main/media/filling-out-base-action-screen-3.png)
+
 ---
 
 ### Optional Fields
+
+At least one of the two record collection fields here are actually required; they are listed as optional to prevent some Flow -> Apex issues:
+
+- Prior records to rollup -- only required if you are using a RT-flow set to run on create and update, or an update RT-flow. Use the collection variable you've already set up in your assignment element and reference the collection variable you made earlier that contains `$Record_Prior`
+- Records to rollup -- actually required for _all_ flows calling the Apex action. For a Record-Triggered Flow, you'll use the collection variable you made earlier that contains `$Record`. This collection could also be set to the results of a `Get Records` element.
+
+Here's a screenshot with the same RT-flow pictured above, with the two collection variables filled out:
+
+![Filling out the base action's first screen](https://github.com/jamessimone/apex-rollup-images/blob/main/media/filling-out-base-action-screen-4.png)
 
 In addition to the required attributes for your invocable, there are quite a few optional properties that can be filled out. Some of these are intended to be used in conjunction with other optional properties; these dependencies are called out within the description wherever applicable. Other properties are compatible but aren't explicitly called out as such: for example, it's possible to perform both a grandparent rollup (Opportunity Line Item -> Opportunity -> Account) _and_ roll up to the ultimate hierarchical account using the hierarchy `Parent Account ID` field.
 
