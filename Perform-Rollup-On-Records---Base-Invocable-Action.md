@@ -77,7 +77,7 @@ Now, let's walk field-by-field through the pictured options on the base Action s
 
 Here's what the base action's required fields look like when filled out:
 
-![Filling out the base action's first screen](https://github.com/jamessimone/apex-rollup-images/blob/main/media/filling-out-base-action-screen-3.png)
+![Filling out the base action's required fields](https://github.com/jamessimone/apex-rollup-images/blob/main/media/filling-out-base-action-screen-3.png)
 
 ---
 
@@ -90,7 +90,7 @@ At least one of the two record collection fields here are actually required; the
 
 Here's a screenshot with the same RT-flow pictured above, with the two collection variables filled out:
 
-![Filling out the base action's first screen](https://github.com/jamessimone/apex-rollup-images/blob/main/media/filling-out-base-action-screen-4.png)
+![Filling out the base action's collection variables](https://github.com/jamessimone/apex-rollup-images/blob/main/media/filling-out-base-action-screen-4.png)
 
 In addition to the required attributes for your invocable, there are quite a few optional properties that can be filled out. Some of these are intended to be used in conjunction with other optional properties; these dependencies are called out within the description wherever applicable. Other properties are compatible but aren't explicitly called out as such: for example, it's possible to perform both a grandparent rollup (Opportunity Line Item -> Opportunity -> Account) _and_ roll up to the ultimate hierarchical account using the hierarchy `Parent Account ID` field.
 
