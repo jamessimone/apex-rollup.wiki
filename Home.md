@@ -5,7 +5,7 @@ When using `apex-rollup`, there's a lot of information in the [Readme](../blob/m
 - through Invocable Actions
   - by using the [`Perform rollup on records` "base" action](./Perform-Rollup-On-Records---Base-Invocable-Action)
   - by using the [`Perform Rollup__mdt-based rollup` action](./Perform-Rollup__mdt-based-rollup-Invocable)
-  - by using the `Process Deferred Rollups` action (the "base" action is only deferred when you opt into deferral as an optional argument on the Invocable Action; the `Rollup__mdt`-based action is deferred by default)
+  - by using the [`Process Deferred Rollups` action](./Process-Deferred-Rollups-Action) (the "base" action is only deferred when you opt into deferral as an optional argument on the Invocable Action; the `Rollup__mdt`-based action is deferred by default)
 - through Apex
 - through Flexipages
   - through the `Recalculate Rollup` tab and application
