@@ -4,8 +4,8 @@ By itself, the `Process Deferred Rollups` action doesn't do anything:
 
 With that being said, it's an important action to add into your flows whenever:
 
-- you're using the [base invocable action](../Perform-Rollup-On-Records---Base-Invocable-Action) with the `Defer Processing` option set to ` {!$GlobalConstant.True}`
-- you're using the [CMDT-driven action](../Perform-Rollup__mdt-based-rollup-Invocable) and either you haven't toggled the `Defer Processing` option (it defaults to `true` within this action), or you've toggled the `Defer Processing` option but still have it set to `{!$GlobalConstant.True}`
+- you're using the [base invocable action](../wiki/Perform-Rollup-On-Records---Base-Invocable-Action) with the `Defer Processing` option set to ` {!$GlobalConstant.True}`
+- you're using the [CMDT-driven action](../wiki/Perform-Rollup__mdt-based-rollup-Invocable) and either you haven't toggled the `Defer Processing` option (it defaults to `true` within this action), or you've toggled the `Defer Processing` option but still have it set to `{!$GlobalConstant.True}`
 
 If you're unsure about whether or not to add this action or not, you can always add it to your flow after all Rollup actions have been declared; there's no harm in having it!
 
