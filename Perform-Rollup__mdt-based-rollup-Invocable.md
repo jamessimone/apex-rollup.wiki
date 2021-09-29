@@ -9,11 +9,11 @@ There are two key differences with this action:
 
 Let's start from the beginning by going screen-by-screen on a new Record-Triggered Flow:
 
-![Setting up a Record-Triggered Flow](https://github.com/jamessimone/apex-rollup-images/blob/main/media/configure-rt-flow.PNG)
+![Setting up a Record-Triggered Flow](./media/configure-rt-flow.PNG)
 
 To properly pass your input variables to the flow, create two Collection variables (you can call them whatever you'd like; I tend to go with `Records` and `OldRecords`):
 
-![Create flow collection variables](https://github.com/jamessimone/apex-rollup-images/blob/main/media/create-flow-collection-variables.PNG)
+![Create flow collection variables](./media/create-flow-collection-variables.PNG)
 
 - the easiest way to do this is to start in an Assignment element and click the box under the "Variable" section
 - click "New Resource"
@@ -28,25 +28,25 @@ To properly pass your input variables to the flow, create two Collection variabl
 
 Here's what your Assignment element should look like once all that jazz is done:
 
-![Assign to collection variables](https://github.com/jamessimone/apex-rollup-images/blob/main/media/assign-to-collection-variables.PNG)
+![Assign to collection variables](./media/assign-to-collection-variables.PNG)
 
 Once you've assigned your variable(s) to their respective collections, you're ready to interact with the CMDT-driven invocable action! Click the "+" sign on your flow path and under "Interactions", select "Action" - by default, the actions are brought up with "Categories" as the filtered-on drop-down on the left side of the pop-up. If you scroll down within this categorized list, you'll find "Rollups" as one of the listed categories:
 
-![Find Rollups in the categorized list of Actions](https://github.com/jamessimone/apex-rollup-images/blob/main/media/search-for-rollups-action-category.PNG)
+![Find Rollups in the categorized list of Actions](./media/search-for-rollups-action-category.PNG)
 
 Now, when you start typing in the Action search bar on the right side of the pop-up, you'll only see options out of the three invocable actions included with `apex-rollup`:
 
-![Find Rollups in the categorized list of Actions](https://github.com/jamessimone/apex-rollup-images/blob/main/media/available-rollup-actions.PNG)
+![Find Rollups in the categorized list of Actions](./media/available-rollup-actions.PNG)
 
 The second search result, `Perform Rollup__mdt-based rollup` is the CMDT-driven invocable action. Once you've selected that, the pop-up will transform and you'll be able to start entering the required information for this Action to work! You'll have to fill out both objects under the "Select Objects" header with the type of child object you're working with* (footnote below) before the other invocable fields will be shown:
 
-![Filling out the CMDT driven action's first screen](https://github.com/jamessimone/apex-rollup-images/blob/main/media/filling-out-cmdt-action-1.png)
+![Filling out the CMDT driven action's first screen](./media/filling-out-cmdt-action-1.png)
 
 *: Unless the rollup is triggered from the parent using the `Is Rollup Started From Parent` optional field, in which case you would be selecting the parent type here.
 
 Once you've filled out these fields, the rest of the Action's fields are displayed:
 
-![Filling out the CMDT action's second screen](https://github.com/jamessimone/apex-rollup-images/blob/main/media/filling-out-cmdt-action-2.png)
+![Filling out the CMDT action's second screen](./media/filling-out-cmdt-action-2.png)
 
 ## Filling Out Action Fields
 

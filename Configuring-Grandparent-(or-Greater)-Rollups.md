@@ -18,7 +18,7 @@ Only one additional field needs to be filled out on the Rollup CMDT record in or
 
 Here's an example CMDT record set up properly:
 
-![Example grandparent rollup](https://github.com/jamessimone/apex-rollup-images/blob/main/media/apex-rollup-grandparent-custom-metadata.png)
+![Example grandparent rollup](./media/apex-rollup-grandparent-custom-metadata.png)
 
 ### The Apex Setup
 
@@ -49,7 +49,7 @@ The reason it's required to also use the one-liner in your Opportunity trigger a
 
 It's possible to use Record-Triggered Flows instead of the Apex-based approach outlined above. For a low or no-code org, this may be preferable; if you're using CMDT Rollup records, you can simply use the Rollup__mdt-based Apex Action to call your grandparent rollups:
 
-![Example grandparent flow](https://github.com/jamessimone/apex-rollup-images/blob/main/media/apex-rollup-grandparent-flow.png)
+![Example grandparent flow](./media/apex-rollup-grandparent-flow.png)
 
 These are the _only_ properties that you need to set:
 
@@ -60,7 +60,7 @@ These are the _only_ properties that you need to set:
 
 This is what the simplest possible RT-flow for create/update would look like after having been set up (note that this assumes that `Defer Processing` was either not set, or was set to `{!$GlobalConstant.True}`:
 
-![What the flow should look like when properly configured](https://github.com/jamessimone/apex-rollup-images/blob/main/media/apex-rollup-grandparent-simple-rt-flow.png)
+![What the flow should look like when properly configured](./media/apex-rollup-grandparent-simple-rt-flow.png)
 
 If you aren't using CMDT, please refer to [the guide on setting up the basic Flow Apex Action](../wiki/Perform-Rollup-On-Records---Base-Invocable-Action) for more detailed instructions.
 

@@ -1,6 +1,6 @@
 By itself, the `Process Deferred Rollups` action doesn't do anything:
 
-![Showing off the process deferred rollups action](https://github.com/jamessimone/apex-rollup-images/blob/main/media/process-deferred-rollups-action.png)
+![Showing off the process deferred rollups action](./media/process-deferred-rollups-action.png)
 
 With that being said, it's an important action to add into your flows whenever:
 

@@ -44,7 +44,7 @@ Note that these logging levels are ranked; ERROR is highest-priority message, an
 
 The easiest way to view the created log messages is to use the `Log` pane in the Salesforce Developer Console:
 
-![Apex Rollup Logging](https://github.com/jamessimone/apex-rollup-images/blob/main/media/apex-rollup-logging.png)
+![Apex Rollup Logging](./media/apex-rollup-logging.png)
 
 Logs will get generated if you:
 
@@ -60,7 +60,7 @@ Since the debug logs are broken up into a variety of different sections, you may
 
 As you become familiar with traversing the different sections of the generated logs, identifying potential problems becomes a lot easier. I always like to ensure my Rollups are set up correctly by reviewing the log entries that start `Rollup: starting rollup for:`, for example:
 
-![Apex Rollup Logging specific section](https://github.com/jamessimone/apex-rollup-images/blob/main/media/apex-rollup-logging-2.png)
+![Apex Rollup Logging specific section](./media/apex-rollup-logging-2.png)
 
 ## Special Notes For Logging Levels
 
@@ -74,5 +74,5 @@ As you become familiar with traversing the different sections of the generated l
 2. `FINER`
 - used exclusively within the `RollupEvaluator` class to print out whether or not a match has occurred for any given calculation item based on exclusion rules like the `Calc Item Where Clause` that you can configure
 
-3. `FINEST` 
+3. `FINEST`
 - used exclusively within the `RollupEvaluator` class to report the `Calc Item Where Clause` that has been supplied
