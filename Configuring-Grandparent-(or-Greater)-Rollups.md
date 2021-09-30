@@ -54,7 +54,7 @@ It's possible to use Record-Triggered Flows instead of the Apex-based approach o
 These are the _only_ properties that you need to set:
 
 - `Rollup Context` - UPSERT for RT-flows set to run on create/update (otherwise you'll need three flows; one set to INSERT for a RT-flow set to run after a record is created; one set to UPDATE for a RT-flow set to run after a record is updated, as well as the DELETE flow stipulated next) and DELETE for a RT-flow to run before a record is deleted.
-- `Prior Records To Rollup` (only necessary if this a RT-flow set to run on create/update) - please see [the New Assignment section for setting up the basic Flow Apex Action](../wiki/Perform-Rollup-On-Records---Base-Invocable-Action) for more information
+- `Prior Records To Rollup` (only necessary if this a RT-flow set to run on create/update) - please see [the New Assignment section for setting up the basic Flow Apex Action](./Perform-Rollup-On-Records---Base-Invocable-Action) for more information
 - `Records To Rollup` - a collection variable with `{!$Record}` in it
 - `Defer Processing` - can be set to `{!$GlobalConstant.False}` if this is the only rollup you're configuring; otherwise, after all of your Apex Actions associated with Rollup, add the `Process Deferred Rollups` Apex Action to kick things off properly
 
@@ -62,7 +62,7 @@ This is what the simplest possible RT-flow for create/update would look like aft
 
 ![What the flow should look like when properly configured](./media/apex-rollup-grandparent-simple-rt-flow.png)
 
-If you aren't using CMDT, please refer to [the guide on setting up the basic Flow Apex Action](../wiki/Perform-Rollup-On-Records---Base-Invocable-Action) for more detailed instructions.
+If you aren't using CMDT, please refer to [the guide on setting up the basic Flow Apex Action](./Perform-Rollup-On-Records---Base-Invocable-Action) for more detailed instructions.
 
 ### Special Considerations For Flow
 
