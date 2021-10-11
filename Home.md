@@ -14,3 +14,7 @@ When using `apex-rollup`, there's a lot of information in the [Readme](../blob/m
 ---
 
 By _far_ the most common issue I hear people having when setting `apex-rollup` up is forgetting to enable the `Rollup Settings` Org Wide Default. Don't forget this step!
+
+---
+
+Developers, make sure to check out the [Rollup Architecture](./Rollup-Architecture) section to see how `apex-rollup` works under the hood.

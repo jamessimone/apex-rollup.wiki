@@ -1,7 +1,7 @@
 ## Architecture Diagram
 
-Best viewed via [this link](./media/rollup-architecture.png):
-![Apex Rollup Architecture diagram](./media/rollup-architecture.png)
+Best viewed via [this link](./media/rollup-architecture.png) or by clicking the image:
+[![Apex Rollup Architecture diagram](./media/rollup-architecture.png)](./media/rollup-architecture.png)
 
 ## High-Level overview
 
