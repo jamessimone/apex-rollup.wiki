@@ -1,5 +1,5 @@
 - [Home](./)
-- [Differences From DLRS](./Differences-From-DLRS)
+- [Differences From DLRS](./Differences-With-DLRS)
 - Flow Usage
   - [Base Invocable Action](./Perform-Rollup-On-Records---Base-Invocable-Action)
   - [CMDT-driven Action](./Perform-Rollup__mdt-based-rollup-Invocable)
