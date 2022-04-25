@@ -17,17 +17,17 @@ It's necessary to use two additional fields on your Rollup CMDT records for ulti
 
 Here's an example Rollup CMDT record configured as both a grandparent and ultimate parent rollup:
 
-![Example Grandparent and Ultimate Parent Rollup](/media/example-grandparent-ultimate-parent-rollup.png)
+![Example Grandparent and Ultimate Parent Rollup](./media/example-grandparent-ultimate-parent-rollup.png)
 
 And an example ultimate parent rollup configured without a grandparent rollup:
 
-![Example Ultimate Parent Rollup](/media/example-ultimate-parent-rollup.png)
+![Example Ultimate Parent Rollup](./media/example-ultimate-parent-rollup.png)
 
 ## Configuring Ultimate Parent Rollups Through Flow
 
 Note that the configuration is essentially the same as with the CMDT, above:
 
-![Showing the configurable Flow fields](/media/example-ultimate-parent-flow.png)
+![Showing the configurable Flow fields](./media/example-ultimate-parent-flow.png)
 
 - Toggle `Should rollup to ultimate hierarchy parent` and set it to `{!$GlobalConstant.True}`:
 - Toggle `Ultimate Parent Field` and write the API field name for the hierarchy/ultimate parent lookup field on your parent-level object
