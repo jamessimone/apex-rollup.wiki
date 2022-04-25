@@ -8,7 +8,7 @@ In this example, it's possible using Apex Rollup to take information from Contac
 
 ## Configuring Ultimate Parent Rollups Through Custom Metadata
 
-If the child object is only one level down from parent, there's no need to use the above two fields in conjunction with the `Grandparent Relationship Field Path` field; it's not necessary for an ultimate parent rollup to be configured as a grandparent rollup unless you're also skipping intermediate objects. If you _are_ skipping intermediate objects, make sure to follow the steps outlined in [the Grandparent Rollup wiki page](<./Configuring-Grandparent-(or-Greater)-Rollups.md>), prior to proceeding here.
+If the child object is only one level down from parent, there's no need to use the above two fields in conjunction with the `Grandparent Relationship Field Path` field; it's not necessary for an ultimate parent rollup to be configured as a grandparent rollup unless you're also skipping intermediate objects. If you _are_ skipping intermediate objects, make sure to follow the steps outlined in [the Grandparent Rollup wiki page](<./Configuring-Grandparent-(or-Greater)-Rollups>), prior to proceeding here.
 
 It's necessary to use two additional fields on your Rollup CMDT records for ultimate parent rollups:
 

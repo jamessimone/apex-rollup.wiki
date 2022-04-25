@@ -7,6 +7,6 @@
 - Advanced
   - [Debugging Using Rollup Logging](./Debugging-Using-The-Apex-Rollup-Logger)
   - [Grandparent or Greater Rollups](<./Configuring-Grandparent-(or-Greater)-Rollups>)
-  - [Hierarchy / Ultimate Parent Rollups](./Configuring-Hierarchy-Ultimate-Parent-Rollups.md)
+  - [Hierarchy / Ultimate Parent Rollups](./Configuring-Hierarchy-Ultimate-Parent-Rollups)
   - [Rollup Architecture](./Rollup-Architecture)
   - [Cancelling Queued Rollups](./Cancelling-Queued-Rollups)
