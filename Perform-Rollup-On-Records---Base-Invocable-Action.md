@@ -35,15 +35,15 @@ Now, when you start typing in the Action search bar on the right side of the pop
 
 ![Find Rollups in the categorized list of Actions](./media/available-rollup-actions.PNG)
 
-The first search result, `Perform rollup on records` is the "base" invocable action. Once you've selected that, the pop-up will transform and you'll be able to start entering the required information for this Action to work! You'll have to fill out both objects under the "Select Objects" header with the type of child object you're working with* (footnote below) before the other invocable fields will be shown:
+The first search result, `Perform rollup on records` is the "base" invocable action. Once you've selected that, the pop-up will transform and you'll be able to start entering the required information for this Action to work! You'll have to fill out both objects under the "Select Objects" header with the type of child object you're working with\* (footnote below) before the other invocable fields will be shown:
 
 ![Filling out the base action's first screen](./media/filling-out-base-action-screen-1.PNG)
 
-*: Unless the rollup is triggered from the parent using the `Is Rollup Started From Parent` optional field, in which case you would be selecting the parent type here.
+\*: Unless the rollup is triggered from the parent using the `Is Rollup Started From Parent` optional field, in which case you would be selecting the parent type here.
 
 Once you've filled out these fields, the rest of the Action's fields are displayed:
 
-![Filling out the base action's first screen](./media/filling-out-base-action-screen-2.png)
+![Filling out the base action's first screen](./media/filling-out-base-action-screen-2.PNG)
 
 ## Filling Out Action Fields
 
@@ -53,12 +53,12 @@ Now, let's walk field-by-field through the pictured options on the base Action s
 
 **Important note before beginning** - while the below fields are the only ones that are required, there are two record collection fields in the optional section, at least one of which is actually required.
 
-* `Calc Item Calc Field` - the field on your child object that contains the value(s) that will be rolled up. Note that you are using the API name (including the `__c` for custom fields) for the field here, not its field label.
-* `Calc Item Lookup Field` - the field on your child object that contains the reference to the parent object. While "lookup" field is part of the name here, the field does not have to be a lookup; any text field containing a Salesforce Id or other unique identifier on another object will work. Like `Calc Item Calc Field`, use the field's API name.
-* `Rollup Object API Name` - this is the API name for the parent object. Going off of the example pictured above, I would use `RollupParent__c` here.
-* `Rollup Object Calc Field` - the API name of the field where the rolled-up values will be stored.
-* `Rollup Object Lookup Field` - the API name of the field that lines up with the parent's unique relationship to its children (this field should match, per parent, the child values found in `Calc Item Lookup Field`). Using `Id` here will be very common when the relationship is a straightforward lookup relationship.
-* `Rollup Operation` - the values here correspond to the values found on the `Rollup__mdt.RollupOperation__c` picklist (and they should be written out in all caps):
+- `Calc Item Calc Field` - the field on your child object that contains the value(s) that will be rolled up. Note that you are using the API name (including the `__c` for custom fields) for the field here, not its field label.
+- `Calc Item Lookup Field` - the field on your child object that contains the reference to the parent object. While "lookup" field is part of the name here, the field does not have to be a lookup; any text field containing a Salesforce Id or other unique identifier on another object will work. Like `Calc Item Calc Field`, use the field's API name.
+- `Rollup Object API Name` - this is the API name for the parent object. Going off of the example pictured above, I would use `RollupParent__c` here.
+- `Rollup Object Calc Field` - the API name of the field where the rolled-up values will be stored.
+- `Rollup Object Lookup Field` - the API name of the field that lines up with the parent's unique relationship to its children (this field should match, per parent, the child values found in `Calc Item Lookup Field`). Using `Id` here will be very common when the relationship is a straightforward lookup relationship.
+- `Rollup Operation` - the values here correspond to the values found on the `Rollup__mdt.RollupOperation__c` picklist (and they should be written out in all caps):
   - AVERAGE
   - CONCAT_DISTINCT
   - CONCAT
@@ -68,7 +68,8 @@ Now, let's walk field-by-field through the pictured options on the base Action s
   - LAST
   - MAX
   - MIN
-* `Rollup Operation Context` - for a Record-Triggered Flow, this describes _when_ the flow will run:
+  - MOST
+- `Rollup Operation Context` - for a Record-Triggered Flow, this describes _when_ the flow will run:
   - INSERT - if your flow only runs after a record is created
   - UPDATE - if your flow only runs after a record is updated
   - UPSERT - if your flow runs after a record is created or updated
@@ -110,5 +111,5 @@ Without further ado, the additional properties:
   - If this is not filled out, the rollup items will be ordered using the `Rollup field on Calc Item` field.
 - `Should rollup to ultimate hierarchy parent` -- must be used in conjunction with `Ultimate Parent Field` (below). Enables hierarchical rollups on any lookup field that is self-referential (e.g. a lookup field back to the same object as the `Lookup Object` field). Set to `{!$GlobalConstant.True}` to enable.
 - `Should run sync` -- basically the opposite of `Defer Processing` (though the two can be used in tandem -- spicy!). When set to `{!$GlobalConstant.True}`, rollup calculations will begin immediately. If `Defer Processing` is also enabled, the synchronous part will only begin after the `Process Deferred Rollup` action is called.
-- `SOQL Where Clause To Exclude Calc Items` -- think of this _like_ adding a SOQL where clause to rollup calculations. The "like" there is important, because not all code paths actually _do_ querying (except to retrieve the parent-level items). Because of this, it's critically important that calculation items have all required fields on them prior to being evaluated using any of the field-level conditions in this clause. If you filter by a parent-level field, for example, and the calculation item doesn't have the parent-level field present on it (see current Github issue #149), the evaluation that determines whether each child record is valid to be included in a rollup calculation won't work correctly.
+- `SOQL Where Clause To Exclude Calc Items` -- think of this _like_ adding a SOQL where clause to rollup calculations. Please see the `Special Considerations For Usage Of The Calc Item Where Clause` section of the README for advanced tidbits.
 - `Ultimate Parent Field` -- used in conjunction with `Should rollup to ultimate hierarchy parent`. The API name of the field on the `Lookup Object` that contains the hierarchy lookup field. On Account, this would be `ParentId`. Unlike `Lookup Field On Lookup Object`, where a lookup field isn't truly required so long as there is a matching key value from the `Calc Item Lookup Field` to the `Rollup Object Lookup Field`, this field truly requires a lookup field as the backing value.

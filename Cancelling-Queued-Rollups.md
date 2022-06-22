@@ -4,7 +4,7 @@ This question originally came up in [a discussion](../discussions/139), but it's
 List<AsyncApexJob> queuedJobs = [
   SELECT Id
   FROM AsyncApexJob
-  WHERE Status = 'Queued'
+  WHERE Status IN ('Queued', 'Processing')
   AND ApexClass.Name = 'RollupAsyncProcessor'
   LIMIT 30
 ];
