@@ -1,6 +1,15 @@
 # Welcome to the Apex Rollup wiki!
 
-When using `apex-rollup`, there's a lot of information in the [Readme](../blob/main/README.md) to go through. To that end, I'm starting to flesh out in more detail (and with more images) the three primary ways to interact with `Rollup` in an org here:
+When using `apex-rollup`, there's a lot of information in the [Readme](../blob/main/README.md) to go through. To that end, I'm starting to flesh out in more detail (and with more images) the three primary ways to interact with `Rollup` in an org on YouTube:
+
+## YouTube Video Tutorials
+
+- [Setup & Full Recalc Walkthrough](https://youtu.be/QBb0r530ZV4)
+- [Record Triggered Flow Setup](https://youtu.be/jZy4gUKjw3Q)
+
+## Wiki Articles
+
+Take a look at using Apex Rollup:
 
 - through Invocable Actions
   - by using the [`Perform rollup on records` "base" action](./Perform-Rollup-On-Records---Base-Invocable-Action)
