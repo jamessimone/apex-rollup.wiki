@@ -6,6 +6,7 @@ When using `apex-rollup`, there's a lot of information in the [Readme](../blob/m
 
 - [Setup & Full Recalc Walkthrough](https://youtu.be/QBb0r530ZV4)
 - [Record Triggered Flow Setup](https://youtu.be/jZy4gUKjw3Q)
+- [Apex Setup with one line of code!](https://youtu.be/RyQHXi5boW0)
 
 ## Wiki Articles
 
