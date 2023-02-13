@@ -7,6 +7,7 @@ When using `apex-rollup`, there's a lot of information in the [Readme](../blob/m
 - [Setup & Full Recalc Walkthrough](https://youtu.be/QBb0r530ZV4)
 - [Record Triggered Flow Setup](https://youtu.be/jZy4gUKjw3Q)
 - [Apex Setup with one line of code!](https://youtu.be/RyQHXi5boW0)
+- [Rollup Control custom metadata configuration](https://youtu.be/vUP_uBB2m-k)
 
 ## Wiki Articles
 
