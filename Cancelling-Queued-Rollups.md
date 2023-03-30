@@ -5,7 +5,7 @@ List<AsyncApexJob> queuedJobs = [
   SELECT Id
   FROM AsyncApexJob
   WHERE Status IN ('Queued', 'Processing')
-  AND ApexClass.Name = 'RollupAsyncProcessor'
+  AND ApexClass.Name IN ('RollupAsyncProcessor', 'RollupDeferredFullRecalcProcessor', 'RollupFullBatchRecalculator')
   LIMIT 30
 ];
 for (AsyncApexJob job : queuedJobs) {
