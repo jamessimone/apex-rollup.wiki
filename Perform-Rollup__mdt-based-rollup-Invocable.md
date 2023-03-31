@@ -5,6 +5,10 @@ There are two key differences with this action:
 - the optional invocable properties act as overrides for what you have set up on your `Rollup` Custom Metadata Type records (more on this in the optional property section)
 - the `Defer Processing` property defaults to `{!$GlobalConstant.True}`, which means that you also need to add the `Process deferred rollups` action after this one so that rollups will run
 
+## Prerequisites
+
+Please ensure you've enabled the `Rollup Setting` Custom Setting org default record prior to setting up any flows - otherwise your rollups won't calculate!
+
 ## Setting Up Your Record-Triggered Flow
 
 Let's start from the beginning by going screen-by-screen on a new Record-Triggered Flow:

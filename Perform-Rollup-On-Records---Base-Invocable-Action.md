@@ -2,6 +2,10 @@
 
 This Invocable Action is referred to as the "base" action because it comes from `Rollup.cls`, the entry point for all things `apex-rollup`. It works best when called from a Record-Triggered Flow, where you have access to the `$Record` and `$Record_Prior` variables.
 
+## Prerequisites
+
+Please ensure you've enabled the `Rollup Setting` Custom Setting org default record prior to setting up any flows - otherwise your rollups won't calculate!
+
 ## Setting Up Your Record-Triggered Flow
 
 Let's start from the beginning by going screen-by-screen on a new Record-Triggered Flow:
