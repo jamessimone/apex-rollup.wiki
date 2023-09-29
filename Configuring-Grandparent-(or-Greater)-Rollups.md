@@ -47,7 +47,7 @@ The reason it's required to also use the one-liner in your Opportunity trigger a
 
 ## Configuring grandparent-level rollups through Flow
 
-It's possible to use Record-Triggered Flows instead of the Apex-based approach outlined above. For a low or no-code org, this may be preferable; if you're using CMDT Rollup records, you can simply use the Rollup__mdt-based Apex Action to call your grandparent rollups:
+It's possible to use Record-Triggered Flows instead of the Apex-based approach outlined above. For a low or no-code org, this may be preferable; if you're using CMDT Rollup records, you can simply use the Rollup\_\_mdt-based Apex Action to call your grandparent rollups:
 
 ![Example grandparent flow](./media/apex-rollup-grandparent-flow.png)
 
@@ -73,4 +73,4 @@ Please note that just like the Apex-configured approach, all intermediate object
 The only thing that's important to keep in mind if you are rolling up to a great-grandparent (or greater!) relationship:
 
 - You need to keep adding on the relationship name in the `Grandparent Relationship Field Path`. If you had a custom object below Opportunity Product that you were rolling up to the Account Annual Revenue field, your relationship field path might look like `OpportunityLineItem__r.Opportunity.Account.AnnualRevenue` (where `OpportunityLineItem__r` was the relationship name for the custom lookup field to Opportunity Product)
-- You also need to add the Apex one-liner or configure additional RT flows on _both_ Opportunity Product and Opportunity; again, any intermediate object in the chain needs to call Apex Rollup so that any reparenting situations can be properly calculated
+- You also need to add the Apex one-liner or configure additional RT flows on _both_ Opportunity Product and Opportunity; again, any intermediate object in the chain needs to call Apex Rollup so that any reparenting situations can be properly calculated. Any rollups configured on intermediate objects are not there to update the intermediate records, but rather exist to ensure that reparenting accurately re-triggers rollups for the eventual grandchildren records
