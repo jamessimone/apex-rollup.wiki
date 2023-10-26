@@ -42,11 +42,11 @@ Now, when you start typing in the Action search bar on the right side of the pop
 
 ![Find Rollups in the categorized list of Actions](./media/available-rollup-actions.PNG)
 
-The second search result, `Perform Rollup__mdt-based rollup` is the CMDT-driven invocable action. Once you've selected that, the pop-up will transform and you'll be able to start entering the required information for this Action to work! You'll have to fill out both objects under the "Select Objects" header with the type of child object you're working with\* (footnote below) before the other invocable fields will be shown:
+The second search result, `Perform Rollup__mdt-based rollup` is the CMDT-driven invocable action. Once you've selected that, the pop-up will transform and you'll be able to start entering the required information for this Action to work! You'll have to fill out both objects under the "Select Objects" header with the type of child object you're working with (footnote below) before the other invocable fields will be shown:
 
 ![Filling out the CMDT driven action's first screen](./media/filling-out-cmdt-action-1.png)
 
-\*: Unless the rollup is triggered from the parent using the `Is Rollup Started From Parent` optional field, in which case you would be selecting the parent type here.
+Footnote: Unless the rollup is triggered from the parent using the `Is Rollup Started From Parent` optional field, in which case you would be selecting the parent type here.
 
 Once you've filled out these fields, the rest of the Action's fields are displayed:
 
@@ -82,8 +82,8 @@ In addition to the required attributes for your invocable, there are quite a few
 
 Without further ado, the additional properties:
 
-- `Calc Item Changed Fields` -- a comma-separated text variable holding the API names of fields you'd like to check for changes. Note that for Record-Triggered Flows using the `UPSERT` rollup context, this calculation won't be done for records that are being newly created; the check will only be done for items that are updated. If you are using a `SOQL Where Clause To Exclude Calc Items`, I would not recommend using this field.
-- `Calc Item Type When Rollup Started From Parent` -- to be used in conjunction with `Is Rollup Started From Parent`. The API name of the child object when the records being passed into the flow are the parent records, and you want to find all matching children for each parent record passed in.
+- `Child Object Changed Fields` -- a comma-separated text variable holding the API names of fields you'd like to check for changes. Note that for Record-Triggered Flows using the `UPSERT` rollup context, this calculation won't be done for records that are being newly created; the check will only be done for items that are updated. If you are using a `SOQL Where Clause To Exclude Calc Items`, I would not recommend using this field.
+- `Child Object Type When Rollup Started From Parent` (optional) - only necessary to provide if `Is Rollup Started From Parent` field is enabled and set to `{!$GlobalConstant.True}` _or_ if you are using the base Rollup invocable action to detect reparenting for an intermediate parent in a grandparent rollup. Normally in this invocable, the child object type is figured out by examining the passed-in collection - but when the collection is the parent records, we need the SObject API name of the children items to be explicitly defined.
 - `Concat Delimiter` -- by default, operations using CONCAT or CONCAT_DISTINCT will use a comma when appending additional values. You can override this default by supplying a value here. Note that if you are rolling up to a multi-select picklist, this field value will be ignored in favor of a semi-colon.
 - `Defer Processing` -- Defaults to `{!$GlobalConstant.True}` when not toggled. If you don't want to use the `Process Deferred Rollups` action, toggle this and set to `{!$GlobalConstant.False}`.
 - `Full Recalculation Default Number Value` -- entering a number in this field will use that number (instead of whatever pre-existing value is on the parent record) as the basis for beginning rollup calculations.
