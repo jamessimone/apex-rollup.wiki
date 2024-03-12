@@ -5,6 +5,7 @@
   - [CMDT-driven Action](./Perform-Rollup__mdt-based-rollup-Invocable)
   - [Process deferred rollups Action](./Process-Deferred-Rollups-Action)
 - Advanced
+  - [Creating Task/User/Event-Based Rollups](./Creating-Task-User-Event-Based-Rollups)
   - [Debugging Using Rollup Logging](./Debugging-Using-The-Apex-Rollup-Logger)
   - [Grandparent or Greater Rollups](<./Configuring-Grandparent-(or-Greater)-Rollups>)
   - [Hierarchy / Ultimate Parent Rollups](./Configuring-Hierarchy-Ultimate-Parent-Rollups)
